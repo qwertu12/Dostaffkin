@@ -1,0 +1,7 @@
+h1 { // селектор в html коде
+  color: green;
+  background: yellow; // фон селектора
+  padding: 50px; // свойство внутренних отступов
+  border: 1px solid black; // рамка плотной заливки
+  border-radius: 30px; // скругление границ
+}
